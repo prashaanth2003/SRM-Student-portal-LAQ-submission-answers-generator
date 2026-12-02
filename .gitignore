@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+gitignore_txt = """# Python
+pycache/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
