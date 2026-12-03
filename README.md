@@ -1,3 +1,5 @@
+usage guide step by step guide: https://drive.google.com/drive/folders/1V12h19xEJ70QH5Ry8iD17m7tESr-kHsX?usp=sharing
+
 <img width="868" height="775" alt="WhatsApp Image 2026-12-02 at 10 35 18 PM" src="https://github.com/user-attachments/assets/8a44c225-bd63-4144-b43c-e2c4aaae80ab" />
 
 
